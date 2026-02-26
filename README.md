@@ -6,7 +6,7 @@ This project analyzes employee attrition patterns using the **IBM HR Analytics d
 
 The dashboard is structured as a business-oriented tool, prioritizing data storytelling and actionable insights for HR decision-makers.
 
-**Dataset source:** https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset/data
+[**Dataset source**](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset/data)
 
 ---
 
@@ -115,5 +115,6 @@ To view and interact with the Power BI report locally, follow these steps:
 
 **Igor Ptaszek**
 
-* \[www.linkedin.com/in/igor-ptaszek]
-* \[www.github.com/IgPtasze]
+* [LinkedIn](www.linkedin.com/in/igor-ptaszek)
+
+* [GitHub](https://github.com/IgPtasze)
