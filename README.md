@@ -115,6 +115,6 @@ To view and interact with the Power BI report locally, follow these steps:
 
 **Igor Ptaszek**
 
-* [LinkedIn](www.linkedin.com/in/igor-ptaszek)
+* [LinkedIn](https://www.linkedin.com/in/igor-ptaszek/)
 
-* [GitHub](https://github.com/IgPtasze)
+* [GitHub](https://github.com/IgPtasze/)
